@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://erosmusic.pages.dev/sitemap.xml
+Sitemap: https://erosound.pages.dev/sitemap.xml
