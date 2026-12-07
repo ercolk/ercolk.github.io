@@ -63,7 +63,17 @@
     .nav-links a.active,.nav-links a:hover{color:#f0444c}
     .nav-links a.active:after{content:"";display:block;height:1px;background:#f0444c;margin-top:12px}
     .nav-social{display:flex;align-items:center;gap:20px;border-left:1px solid rgba(255,255,255,.55);padding-left:28px;font-size:20px}
-    .nav-social a{opacity:.9;transition:.2s}.nav-social a:hover{color:#f0444c}
+    .nav-social a{opacity:.9;transition:.2s;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px}.nav-social a svg{width:20px;height:20px;display:block}.nav-social a:hover{color:#f0444c}
+    .platforms-section{padding:78px 0 88px;background:linear-gradient(180deg,#0b0a0c,#09090a)}
+    .platform-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+    .platform-card{min-height:94px;padding:20px 22px;display:flex;align-items:center;gap:16px;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.025);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+    .platform-card:hover{border-color:rgba(239,52,75,.7);background:rgba(239,52,75,.07);transform:translateY(-2px)}
+    .platform-card>span:nth-child(2){display:grid;gap:5px}.platform-card strong{font:600 14px var(--sans);letter-spacing:.02em}.platform-card small{font:10px var(--mono);color:var(--muted);letter-spacing:.06em}.platform-card>b{margin-left:auto;color:#ef344b;font-size:18px;font-weight:400}
+    .platform-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);border-radius:50%;font:700 20px var(--sans);color:#f4f1ec}
+    .youtube-mark{font-size:15px}.apple-mark{font-size:23px}.itunes-mark{font-size:24px}.deezer-mark{font-size:19px}.fizy-mark{font-size:20px;font-weight:800}
+    @media(max-width:760px){.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.platform-card{padding:15px 12px;gap:10px;min-height:82px}.platform-mark{width:32px;height:32px;flex:0 0 32px}.platform-card strong{font-size:12px}.platform-card small{font-size:9px}.nav-social{gap:10px}.nav-social a{width:18px;height:18px}.nav-social a svg{width:17px;height:17px}}
+    @media(max-width:390px){.platform-grid{grid-template-columns:1fr}}
+
     .hero{min-height:680px;height:100svh;max-height:1100px;align-items:center;
       background-image:linear-gradient(90deg,rgba(5,4,5,.18) 0%,rgba(5,4,5,.08) 50%,rgba(5,4,5,.16) 100%),linear-gradient(0deg,rgba(5,4,5,.48),transparent 42%,rgba(5,4,5,.14)),url("assets/eros-hero-sunset.png");
       background-position:center center;background-size:cover}
@@ -94,8 +104,15 @@
   <header class="nav" id="nav">
     <div class="shell nav-inner">
       <a class="brand" href="#home" aria-label="Eros ana sayfa">EROS</a>
-      <nav class="nav-links" aria-label="Ana menü"><a class="active" href="#home">ANA SAYFA</a><a href="#music">MÜZİK</a><a href="#catalog">YAYINLAR</a><a href="#visualizer">GÖRSEL DÜNYA</a><a href="#about">HAKKIMDA</a><a href="#contact">İLETİŞİM</a></nav>
-      <div class="nav-social"><a href="https://open.spotify.com/intl-tr/artist/7EG25OyZ9mZRvulVctcfcn" target="_blank" rel="noopener" aria-label="Spotify">◉</a><a href="#visualizer" aria-label="YouTube">▶</a><a href="mailto:eren.colak@hotmail.com" aria-label="E-posta">✉</a></div>
+      <nav class="nav-links" aria-label="Ana menü"><a class="active" href="#home">ANA SAYFA</a><a href="#music">MÜZİK</a><a href="#catalog">PLATFORMLAR</a><a href="#visualizer">GÖRSEL DÜNYA</a><a href="#about">HAKKIMDA</a><a href="#contact">İLETİŞİM</a></nav>
+      <div class="nav-social" aria-label="Müzik platformları">
+        <a href="https://open.spotify.com/intl-tr/artist/7EG25OyZ9mZRvulVctcfcn" target="_blank" rel="noopener noreferrer" aria-label="Spotify" title="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M6.4 9.1c4.1-1.2 8.7-.7 12 1.4M7.2 12.2c3.5-1 7.3-.5 10.1 1.2M8 15.1c2.8-.7 5.8-.3 8.1 1" fill="none" stroke="#090909" stroke-width="1.5" stroke-linecap="round"/></svg></a>
+        <a href="https://youtu.be/bVWlgWr909Y?si=HPu1Go7nzFheRC3n" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a>
+        <a href="https://music.apple.com/tr/artist/eros/6836377134" target="_blank" rel="noopener noreferrer" aria-label="Apple Music" title="Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.7 2.2v13.1a3.3 3.3 0 1 1-1.8-2.9V6.1l-7.1 1.5v9.9A3.3 3.3 0 1 1 6 14.6V5.8z"/></svg></a>
+        <a href="https://music.apple.com/tr/artist/eros/6836377134" target="_blank" rel="noopener noreferrer" aria-label="iTunes" title="iTunes"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 1 0 0 19.6 9.8 9.8 0 0 0 0-19.6Zm4.1 13.1-6.4 1.5a1.5 1.5 0 1 1-.7-2.9l4.8-1.1V7.2l2.3-.5z"/></svg></a>
+        <a href="https://link.deezer.com/s/359RCYDJDxv2vYwzJfs5R" target="_blank" rel="noopener noreferrer" aria-label="Deezer" title="Deezer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16h4v3H2zm5-4h4v7H7zm5-4h4v11h-4zm5-4h5v15h-5z" fill="currentColor"/></svg></a>
+        <a href="https://listen.fizy.com/album/--/gecen-zamana/fizy/MDg2ODA5NDg2MTA5OTI?Country=TR&amp;deeplink=Album" target="_blank" rel="noopener noreferrer" aria-label="Fizy" title="Fizy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h14v4H9v3h8v4H9v7H5V3z"/></svg></a>
+      </div>
     </div>
   </header>
 
@@ -135,22 +152,20 @@
       </div>
     </section>
 
-    <section class="catalog-section" id="catalog">
+    <section class="catalog-section platforms-section" id="catalog">
       <div class="shell">
         <div class="section-head">
-          <div><div class="section-kicker mono">01.1 / FULL CATALOG</div><h2>Tüm yayınlar<span class="accent">.</span></h2></div>
-          <p class="section-note">Eros'un yayınlarını ve parçalarını tek yerde keşfet.</p>
+          <div><div class="section-kicker mono">01.1 / LISTEN EVERYWHERE</div><h2>Platformlar<span class="accent">.</span></h2></div>
+          <p class="section-note">Geçen Zamana'yı ve EROS yayınlarını tercih ettiğin platformda keşfet.</p>
         </div>
-        <div class="catalog-frame">
-          <iframe
-            src="https://d.hlmuzik.com/eros"
-            title="Eros müzik kataloğu"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="autoplay; encrypted-media; picture-in-picture"
-            allowfullscreen></iframe>
+        <div class="platform-grid">
+          <a class="platform-card" href="https://open.spotify.com/intl-tr/artist/7EG25OyZ9mZRvulVctcfcn" target="_blank" rel="noopener noreferrer"><span class="platform-mark spotify-mark">◉</span><span><strong>Spotify</strong><small>Dinlemeye başla</small></span><b>↗</b></a>
+          <a class="platform-card" href="https://youtu.be/bVWlgWr909Y?si=HPu1Go7nzFheRC3n" target="_blank" rel="noopener noreferrer"><span class="platform-mark youtube-mark">▶</span><span><strong>YouTube</strong><small>Videoyu izle</small></span><b>↗</b></a>
+          <a class="platform-card" href="https://music.apple.com/tr/artist/eros/6836377134" target="_blank" rel="noopener noreferrer"><span class="platform-mark apple-mark">♫</span><span><strong>Apple Music</strong><small>Sanatçı profili</small></span><b>↗</b></a>
+          <a class="platform-card" href="https://music.apple.com/tr/artist/eros/6836377134" target="_blank" rel="noopener noreferrer"><span class="platform-mark itunes-mark">♪</span><span><strong>iTunes</strong><small>Apple sanatçı bağlantısı</small></span><b>↗</b></a>
+          <a class="platform-card" href="https://link.deezer.com/s/359RCYDJDxv2vYwzJfs5R" target="_blank" rel="noopener noreferrer"><span class="platform-mark deezer-mark">▥</span><span><strong>Deezer</strong><small>Dinlemeye başla</small></span><b>↗</b></a>
+          <a class="platform-card" href="https://listen.fizy.com/album/--/gecen-zamana/fizy/MDg2ODA5NDg2MTA5OTI?Country=TR&amp;deeplink=Album" target="_blank" rel="noopener noreferrer"><span class="platform-mark fizy-mark">F</span><span><strong>fizy</strong><small>Albümü keşfet</small></span><b>↗</b></a>
         </div>
-        <p class="catalog-fallback mono">Liste görünmüyorsa <a href="https://d.hlmuzik.com/eros" target="_blank" rel="noopener">Eros yayın listesini ayrı pencerede aç ↗</a></p>
       </div>
     </section>
 
@@ -169,8 +184,7 @@
             <div class="time"><span id="currentTime">0:00</span> / <span id="duration">0:00</span></div>
           </div>
         </div>
-        <div class="player-hint" id="playerHint">Oynatıcı hazır. Ses dosyası eklendiğinde aktif olacaktır: assets/gecen-zamana.mp3</div>
-        <audio id="audio" preload="metadata" crossorigin="anonymous" src="assets/gecen-zamana.mp3"></audio>
+<audio id="audio" preload="metadata" crossorigin="anonymous" src="assets/gecen-zamana.mp3"></audio>
       </div>
     </section>
 
@@ -223,7 +237,6 @@
   (() => {
     const audio = document.getElementById('audio');
     const play = document.getElementById('play');
-    const hint = document.getElementById('playerHint');
     const progress = document.getElementById('progress');
     const fill = document.getElementById('progressFill');
     const current = document.getElementById('currentTime');
@@ -257,13 +270,13 @@
     }
     play.addEventListener('click',async()=>{
       if(!audio.querySelector('source') && audio.getAttribute('src')==='assets/gecen-zamana.mp3'){
-        try{const r=await fetch(audio.src,{method:'HEAD'});if(!r.ok)throw new Error('missing')}catch(e){hint.textContent='MP3 dosyası henüz eklenmedi. assets/gecen-zamana.mp3 dosyasını yükleyince oynatıcı aktif olacak.';return}
+        try{const r=await fetch(audio.src,{method:'HEAD'});if(!r.ok)throw new Error('missing')}catch(e){return}
       }
-      try{await setupAudio();if(audio.paused){await audio.play();play.textContent='Ⅱ';play.setAttribute('aria-label','Duraklat');hint.textContent='Şimdi çalıyor · Geçen Zamana';state.textContent='LIVE — FREQUENCY RESPONSE'}else{audio.pause();play.textContent='▶';play.setAttribute('aria-label','Oynat');hint.textContent='Duraklatıldı.';state.textContent='PAUSED'}}catch(e){hint.textContent='Ses dosyası yüklenemedi. MP3 dosyasının yolunu kontrol et.'}
+      try{await setupAudio();if(audio.paused){await audio.play();play.textContent='Ⅱ';play.setAttribute('aria-label','Duraklat');state.textContent='LIVE — FREQUENCY RESPONSE'}else{audio.pause();play.textContent='▶';play.setAttribute('aria-label','Oynat');state.textContent='PAUSED'}}catch(e){}
     });
     audio.addEventListener('loadedmetadata',()=>duration.textContent=fmt(audio.duration));
     audio.addEventListener('timeupdate',()=>{current.textContent=fmt(audio.currentTime);const p=audio.duration?audio.currentTime/audio.duration*100:0;fill.style.width=p+'%';progress.setAttribute('aria-valuenow',Math.round(p))});
-    audio.addEventListener('ended',()=>{play.textContent='▶';play.setAttribute('aria-label','Oynat');hint.textContent='Parça sona erdi.';state.textContent='STANDBY — WAITING FOR SOUND'});
+    audio.addEventListener('ended',()=>{play.textContent='▶';play.setAttribute('aria-label','Oynat');state.textContent='STANDBY — WAITING FOR SOUND'});
     volume.addEventListener('input',()=>audio.volume=Number(volume.value));
     function seek(e){if(!audio.duration)return;const r=progress.getBoundingClientRect();audio.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*audio.duration}
     progress.addEventListener('click',seek);
