@@ -75,7 +75,7 @@
     @media(max-width:390px){.platform-grid{grid-template-columns:1fr}}
 
     .hero{min-height:680px;height:100svh;max-height:1100px;align-items:center;
-      background-image:linear-gradient(90deg,rgba(5,4,5,.18) 0%,rgba(5,4,5,.08) 50%,rgba(5,4,5,.16) 100%),linear-gradient(0deg,rgba(5,4,5,.48),transparent 42%,rgba(5,4,5,.14)),url("assets/eros-hero-sunset.png");
+      background-image:linear-gradient(90deg,rgba(5,4,5,.18) 0%,rgba(5,4,5,.08) 50%,rgba(5,4,5,.16) 100%),linear-gradient(0deg,rgba(5,4,5,.48),transparent 42%,rgba(5,4,5,.14)),url("assets/eros-hero-studio.jpg");
       background-position:center center;background-size:cover}
     .hero:after{background:linear-gradient(0deg,rgba(5,5,6,.28),transparent 23%,transparent 80%,rgba(0,0,0,.24))}
     .hero-glow{display:none}
@@ -97,7 +97,17 @@
       .hero h1{font-size:clamp(82px,22vw,142px)}
       .hero-sub{font-size:clamp(23px,6vw,32px);margin-bottom:34px}
     }
-\n    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+\n
+    /* Hero: studio photo — text sits bottom-left over the dark jacket so face, keyboard and painting stay clear */
+    .hero{align-items:flex-end;padding-bottom:max(110px,13vh);background-image:linear-gradient(90deg,rgba(5,4,5,.5) 0%,rgba(5,4,5,.18) 45%,rgba(5,4,5,0) 70%),linear-gradient(0deg,rgba(5,4,5,.72),transparent 50%,rgba(5,4,5,.12)),url("assets/eros-hero-studio.jpg");background-position:center center;background-size:cover}
+    .hero-content{padding-top:0}
+    .hero h1{font-size:clamp(100px,13vw,200px)}
+    @media(max-width:760px){
+      .hero{padding-bottom:120px;background-image:linear-gradient(0deg,rgba(5,4,5,.92) 0%,rgba(5,4,5,.62) 38%,rgba(5,4,5,.12) 72%),url("assets/eros-hero-studio.jpg");background-position:20% center}
+      .hero-content{margin:0;width:100%;padding:0 18px}
+      .hero h1{font-size:clamp(82px,22vw,142px)}
+    }
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
   </style>
 </head>
 <body>
