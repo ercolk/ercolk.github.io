@@ -97,13 +97,16 @@
       .hero h1{font-size:clamp(82px,22vw,142px)}
       .hero-sub{font-size:clamp(23px,6vw,32px);margin-bottom:34px}
     }
-\n
+
     /* Hero: studio photo — text sits bottom-left over the dark jacket so face, keyboard and painting stay clear */
     .hero{align-items:flex-end;padding-bottom:max(110px,13vh);background-image:linear-gradient(90deg,rgba(5,4,5,.5) 0%,rgba(5,4,5,.18) 45%,rgba(5,4,5,0) 70%),linear-gradient(0deg,rgba(5,4,5,.72),transparent 50%,rgba(5,4,5,.12)),url("assets/eros-hero-studio.jpg");background-position:center center;background-size:cover}
     .hero-content{padding-top:0}
     .hero h1{font-size:clamp(100px,13vw,200px)}
-    @media(max-width:760px){
-      .hero{padding-bottom:120px;background-image:linear-gradient(0deg,rgba(5,4,5,.92) 0%,rgba(5,4,5,.62) 38%,rgba(5,4,5,.12) 72%),url("assets/eros-hero-studio.jpg");background-position:20% center}
+    /* Phones / portrait screens: show the photo scaled down at the top (not zoomed in on the face), text on dark below */
+    @media(max-width:760px),(max-aspect-ratio:1/1){
+      .hero{--iw:min(230vw,1000px);--ih:calc(var(--iw)*.4285);align-items:flex-end;padding-bottom:100px;background-color:#050405;background-repeat:no-repeat;
+        background-image:linear-gradient(180deg,rgba(5,4,5,.6) 0,rgba(5,4,5,0) 90px),linear-gradient(180deg,rgba(5,4,5,0) 0,rgba(5,4,5,0) calc(64px + var(--ih)*.5),#050405 calc(64px + var(--ih) - 2px)),url("assets/eros-hero-studio.jpg");
+        background-size:100% 100%,100% 100%,var(--iw) auto;background-position:0 0,0 0,28% 64px}
       .hero-content{margin:0;width:100%;padding:0 18px}
       .hero h1{font-size:clamp(82px,22vw,142px)}
     }
